@@ -1,0 +1,495 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* 
+.raleway-<uniquifier> {
+font-family: "Raleway", sans-serif;
+font-optical-sizing: auto;
+font-weight: <weight>;
+font-style: normal;
+} */
+
+/* header */
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    background: linear-gradient(180deg, #fff 0%, #f4f4f4 100%);
+
+    font-family: "Raleway", sans-serif;
+}
+
+.container {
+    padding: 0 45px;
+}
+
+p {
+    margin: 0;
+    font-weight: 700;
+    font-size: 34px;
+    letter-spacing: 0.15em;
+    line-height: 170%;
+    text-transform: uppercase;
+    text-align: center;
+    color: #000;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+
+/* HEADER */
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    margin-top: 20px;
+
+}
+
+.header__title {
+    margin: 0;
+    margin-bottom: 50px;
+
+    font-weight: 600;
+    font-size: 64px;
+    letter-spacing: -0.06em;
+    text-transform: uppercase;
+
+    color: #000;
+
+
+}
+
+.header__nav ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+
+    list-style: none;
+
+
+}
+
+.header__nav ul a {
+
+    font-weight: 600;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #8a8a8a;
+}
+
+/* MAIN */
+
+.t-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-wrapper {
+    display: grid;
+
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(7, 250px);
+
+    grid-template-areas:
+        "img-1 img-1 bej-color-1 bike img-5 img-5"
+        "img-1 img-1 img-3 img-3 color-red-1 color-red-1"
+        "img-2 img-2 img-3 img-3 bej-color-3 bej-color-3"
+        "img-2 img-2 img-3 img-3 helmet color-black"
+        "img-2 img-2 color-red-2 color-red-2 img-6 img-6"
+        "bej-color-2 bej-color-2 img-4 img-4 img-6 img-6"
+        "bej-color-2 bej-color-2 img-4 img-4 color-blue color-blue";
+
+}
+
+img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+}
+
+
+.img-1 {
+    grid-area: img-1;
+
+
+}
+
+.img-2 {
+    grid-area: img-2;
+}
+
+.img-3 {
+    grid-area: img-3;
+
+}
+
+.img-3 img {
+    object-position: top;
+
+}
+
+.img-4 {
+    grid-area: img-4;
+
+}
+
+.img-5 {
+    grid-area: img-5;
+
+}
+
+.img-6 {
+    grid-area: img-6;
+
+}
+
+
+
+.helmet {
+    padding: 40px 10px;
+    grid-area: helmet;
+
+    background-color: #80C7E3;
+
+}
+
+.bike {
+    grid-area: bike;
+
+    background-color: #80C7E3;
+
+    padding: 60px 10px;
+
+}
+
+.bej-color-1 {
+    padding: 0 10px;
+    grid-area: bej-color-1;
+    background-color: #FFF4DE;
+
+}
+
+.bej-color-2 {
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+
+    grid-area: bej-color-2;
+    background-color: #FFF4DE;
+}
+
+.text {
+    padding: 0 10px;
+    display: flex;
+    flex-grow: 1;
+    align-items: center;
+}
+
+
+.line-wrapper {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+
+    background: repeating-linear-gradient(to bottom, red 0px, red 8px, transparent 8px, transparent 20px);
+    height: 42%;
+}
+
+.bej-color-3 {
+    padding: 0 10px;
+
+    grid-area: bej-color-3;
+    background-color: #FFF4DE;
+}
+
+.blue-color {
+    padding: 0 10px;
+    grid-area: color-blue;
+    background-color: #80C7E3;
+
+
+}
+
+.red-color-1 {
+    padding: 0 10px;
+
+    grid-area: color-red-1;
+    background-color: #EC0E44;
+
+}
+
+.red-color-1 p {
+    line-height: 170%;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+
+    color: #fff;
+}
+
+
+.red-color-2 {
+    padding: 0 10px;
+    grid-area: color-red-2;
+    background-color: #EC0E44;
+}
+
+.red-color-2 p {
+    color: white;
+
+}
+
+.black-color {
+    padding: 0 10px;
+    grid-area: color-black;
+    background-color: black;
+
+    line-height: 170%;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+
+    color: #fff;
+
+}
+
+.black-color p {
+    line-height: 170%;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+
+    color: #fff;
+}
+
+.footer {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+
+.footer__container {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr 1fr;
+
+}
+
+
+.footer ul {
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    letter-spacing: 0px;
+    list-style: none;
+
+}
+
+
+.footer__autor p {
+    text-align: left;
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 30px;
+    letter-spacing: 0;
+    text-transform: uppercase;
+    color: #5a5a5a;
+
+}
+
+.footer__autor a {
+    font-weight: 600;
+    color: #5a5a5a;
+}
+
+.footer ul a {
+    text-align: left;
+    font-weight: 400;
+    font-size: 24px;
+    text-transform: uppercase;
+    color: #5a5a5a;
+}
+
+
+
+@media (max-width: 1480px) {
+
+    .container {
+        padding: 0;
+    }
+
+    .header__nav li:first-child {
+        display: none;
+    }
+
+    .header {
+        padding: 0 20px;
+
+    }
+
+    .header__title {
+        margin-bottom: 30px;
+    }
+
+    .image-wrapper {
+        display: grid;
+
+        grid-template-columns: 2fr 1fr 1fr 2fr;
+        grid-template-rows: repeat(10, 250px);
+
+        grid-template-areas:
+            "img-1 img-1 img-1 bej-color-1"
+            "img-1 img-1 img-1 bike"
+            "color-red-1 color-red-1 color-red-1 color-red-1"
+            "helmet img-3 img-3 img-3"
+            "color-black img-3 img-3 img-3"
+            "color-blue img-3 img-3 img-3"
+            "color-red-2 color-red-2 bej-color-3 bej-color-3"
+            "img-5 img-5 img-6 img-6"
+            "img-5 img-5 img-6 img-6"
+            "bej-color-2 bej-color-2 bej-color-2 bej-color-2";
+
+    }
+
+    .img-4 {
+        display: none;
+    }
+
+    .img-2 {
+        display: none;
+    }
+
+    .line-wrapper {
+        display: none;
+    }
+
+    .blue-color {
+        padding: 0;
+    }
+
+    .footer {
+        margin-top: 40px;
+        margin-bottom: 40px;
+    }
+
+    .footer__container {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+
+        grid-template-areas:
+            "footer__nav footer__info"
+            "footer__autor footer__autor";
+
+
+        gap: 40px 0;
+    }
+
+    .footer__autor {
+        padding-left: 30px;
+        grid-area: footer__autor;
+    }
+
+    .footer__nav {
+        padding-left: 30px;
+        grid-area: footer__nav;
+
+    }
+
+    .footer__info {
+        grid-area: footer__info;
+
+    }
+
+
+
+
+}
+
+
+@media (max-width: 749px) {
+
+    .header {
+        margin-bottom: 30px;
+        margin-top: 10px;
+
+        padding: 0 40px;
+    }
+
+    .header__nav ul {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    svg {
+        width: 126px;
+    }
+
+    .image-wrapper {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: repeat(11, 180px);
+
+        grid-template-areas:
+            "bej-color-1 bike"
+            "img-1 img-1"
+            "img-1 img-1"
+            "color-red-1 color-red-1"
+            "img-3 helmet"
+            "img-3 color-black"
+            "img-3 color-blue"
+            "color-red-2 color-red-2"
+            "bej-color-3 bej-color-3"
+            "img-5 img-6"
+            "bej-color-2 bej-color-2";
+    }
+
+    .image-wrapper div p {
+        font-size: 28px;
+        letter-spacing: 0;
+    }
+
+    .footer {
+        margin-top: 30px;
+        margin-bottom: 30px;
+
+        padding: 0 35px;
+    }
+
+    .footer__container {
+        display: flex;
+        flex-direction: column;
+
+        gap: 25px;
+    }
+
+    .footer__container div p,
+    .footer__container div li {
+        text-align: center;
+    }
+
+    .footer ul {
+        gap: 25px;
+    }
+
+    .footer p {
+        text-transform: none;
+    }
+
+
+    .footer__nav {
+        padding-left: 0;
+    }
+
+    .footer__autor {
+        padding-left: 0;
+    }
+}
